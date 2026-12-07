@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lazy Tax: screenshots</title>
+<meta name="description" content="Screens, store art, motion and user flow from The Lazy Tax, a stakes-for-goals app.">
+<meta name="theme-color" content="#0E1116">
+<link rel="preload" href="fonts/Nunito-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="site-brand" href="#top"><img src="img/logo.png" alt="" width="32" height="32"><span>The Lazy <b>Tax</b></span></a>
+  <nav aria-label="Sections"><a href="#screens">Screens</a><a href="#flow-sec">Flow</a><a href="#motion">Motion</a></nav>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+  <img class="hero-logo" src="img/logo-hero.webp" alt="The Lazy Tax app icon" width="200" height="200">
+  <h1>Lock it. Do it. <span>Prove it.</span></h1>
+  <p>A screenshot gallery for The Lazy Tax, the goals app where you put a stake on what you say you will do. Every image is labelled; click one to open it, arrow keys to browse.</p>
+</div>
+
+<section id="screens"><div class="wrap"><div class="sec"><h2>Screens &amp; store art</h2>
+  <p class="note">App screens first, then the store listing art for each platform.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter screenshots by tag"></div>
+  <p><button type="button" class="chip" id="toggle-all">Collapse all groups</button></p>
+  <div id="groups"></div>
+</div></div></section>
+
+<section id="flow-sec"><div class="wrap"><div class="sec"><h2>User flow</h2>
+  <p class="note">The main journey first, then every route in the app.</p>
+  <h3 class="sub">The main journey</h3>
+  <ol class="journey" id="journey"></ol>
+  <h3 class="sub">Every route</h3>
+  <p class="note">Built from the app's real routes. Hover, tap or focus a screen to trace its connections. Blue = the five bottom-nav tabs. Scroll sideways on small screens.</p>
+  <div class="flow-scroll" tabindex="0" role="region" aria-label="User flow diagram, scrolls sideways"><div class="flow" id="flow"></div></div>
+</div></div></section>
+
+<section id="motion"><div class="wrap"><div class="sec"><h2>Motion</h2>
+  <p class="note">Short loops of the app's animations. They pause off-screen and stay still if you prefer reduced motion.</p>
+  <div class="clips" id="clips"></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">Screens captured from app.<br>© 2026 The Lazy Corp.</div></footer>
+
+<dialog id="lb" aria-label="Screenshot viewer">
+  <div class="lb">
+    <button class="close" id="lb-close" type="button" aria-label="Close">×</button>
+    <div class="stage"><img id="lb-img" alt=""></div>
+    <aside class="cap" aria-live="polite">
+      <small id="lb-group"></small><b id="lb-title"></b><span id="lb-desc"></span>
+      <div class="tags" id="lb-tags"></div>
+      <div class="lbflow" id="lb-flow" aria-label="Where this screen sits in the flow"></div>
+      <div class="nav">
+        <button id="lb-prev" type="button" aria-label="Previous screenshot">‹</button>
+        <em id="lb-count"></em>
+        <button id="lb-next" type="button" aria-label="Next screenshot">›</button>
+      </div>
+    </aside>
+  </div>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
